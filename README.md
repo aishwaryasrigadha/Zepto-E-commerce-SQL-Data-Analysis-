@@ -184,7 +184,7 @@ pricing questions.
 
 ## Author
 
-**AIAHWARYA SRIGADHA**
+**AISHWARYA SRIGADHA**
 
 ------------------------------------------------------------------------
 
